@@ -20,19 +20,21 @@ export default function AuthLayout({
             <div className="relative items-center justify-center  flex z-1">
               {/* <!-- ===== Common Grid Shape Start ===== --> */}
               <GridShape />
-              <div className="flex flex-col items-center max-w-xs">
-                <Link href="/" className="block mb-4">
-                  <Image
-                    width={231}
-                    height={48}
-                    src="./images/logo/auth-logo.svg"
-                    alt="Logo"
-                  />
-                </Link>
-                <p className="text-center text-gray-400 dark:text-white/60">
-                  Free and Open-Source Tailwind CSS Admin Dashboard Template
+              <Link href="/" className="block mb-4 text-center">
+                <h1 className="text-3xl font-bold text-white dark:text-white">
+                  PReS
+                </h1>
+
+                <p className="text-xs text-gray-300 dark:text-white/60 mt-1">
+                  Procurement Request System
                 </p>
-              </div>
+
+                <div className="mt-4 space-y-2 flex flex-col items-center overflow-hidden">
+                  <div className="h-1 w-40 bg-white/30 animate-[slide_2s_ease-in-out_infinite] rounded"></div>
+                  <div className="h-1 w-28 bg-white/30 animate-[slide_2s_ease-in-out_infinite] delay-150 rounded"></div>
+                  <div className="h-1 w-36 bg-white/30 animate-[slide_2s_ease-in-out_infinite] delay-300 rounded"></div>
+                </div>
+              </Link>
             </div>
           </div>
           <div className="fixed bottom-6 right-6 z-50 hidden sm:block">
